@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F3F1EC;
+  --color-paper-dim: #EAE7DF;
+  --color-card: #FBFAF7;
+  --color-ink: #24291F;
+  --color-ink-soft: #5C6355;
+  --color-moss: #4B6350;
+  --color-moss-deep: #364838;
+  --color-moss-light: #DCE3D6;
+  --color-amber: #B8863B;
+  --color-amber-soft: #EFE1C7;
+  --color-clay: #A8785B;
+  --color-line: #DAD5C9;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'IBM Plex Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+.font-display { font-family: var(--font-display); }
+.font-mono { font-family: var(--font-mono); }
+
+/* faint topographic texture for hero surfaces */
+.contour-bg {
+  background-image:
+    repeating-radial-gradient(circle at 20% 30%, transparent 0, transparent 18px, rgba(75,99,80,0.05) 19px, transparent 20px),
+    repeating-radial-gradient(circle at 85% 70%, transparent 0, transparent 24px, rgba(75,99,80,0.045) 25px, transparent 26px);
+}
+
+::-webkit-scrollbar { display: none; }
+* { -ms-overflow-style: none; scrollbar-width: none; }
+
+:focus-visible {
+  outline: 2px solid var(--color-moss);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
