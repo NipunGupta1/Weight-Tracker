@@ -58,3 +58,5 @@ The visual language is built around the app's name: the weight chart ("TrailChar
 - Food entry is manual-only in this version (no barcode scanning or food database lookup), by design.
 - All data is local to the device/browser. Exporting JSON or CSV from Settings is the only way to back it up or move it elsewhere.
 - Clearing data in Settings is irreversible — it wipes the `weights` and `foods` tables directly.
+
+#Postgres will be added later
